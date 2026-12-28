@@ -1,0 +1,230 @@
+{
+  "generated_at_utc": "2026-12-28T20:31:32+00:00",
+  "dataset": {
+    "name": "UCI Adult Census Income (OpenML version=2)",
+    "rows_deduplicated": 48790,
+    "train_rows": 39032,
+    "test_rows": 9758,
+    "positive_rate_gt_50k": 0.2394,
+    "cv_folds": 5,
+    "random_state": 42
+  },
+  "cv_benchmark": {
+    "dummy_baseline": {
+      "roc_auc_mean": 0.5,
+      "pr_auc_mean": 0.2394,
+      "f1_mean": 0.0,
+      "accuracy_mean": 0.7606,
+      "roc_auc_std": 0.0,
+      "pr_auc_std": 0.0,
+      "f1_std": 0.0,
+      "accuracy_std": 0.0
+    },
+    "logistic_regression": {
+      "roc_auc_mean": 0.9056,
+      "pr_auc_mean": 0.7621,
+      "f1_mean": 0.6784,
+      "accuracy_mean": 0.8079,
+      "roc_auc_std": 0.0011,
+      "pr_auc_std": 0.0018,
+      "f1_std": 0.0022,
+      "accuracy_std": 0.0019
+    },
+    "random_forest": {
+      "roc_auc_mean": 0.9181,
+      "pr_auc_mean": 0.8062,
+      "f1_mean": 0.6917,
+      "accuracy_mean": 0.8163,
+      "roc_auc_std": 0.0019,
+      "pr_auc_std": 0.0036,
+      "f1_std": 0.0011,
+      "accuracy_std": 0.0006
+    },
+    "hist_gradient_boosting": {
+      "roc_auc_mean": 0.928,
+      "pr_auc_mean": 0.8277,
+      "f1_mean": 0.7104,
+      "accuracy_mean": 0.8726,
+      "roc_auc_std": 0.0012,
+      "pr_auc_std": 0.0015,
+      "f1_std": 0.0052,
+      "accuracy_std": 0.002
+    }
+  },
+  "selected_model": "hist_gradient_boosting",
+  "oof_tuned_threshold": 0.36,
+  "oof_best_f1": 0.7277,
+  "test_metrics_all_models_at_0_5": {
+    "logistic_regression": {
+      "threshold": 0.5,
+      "accuracy": 0.8045,
+      "precision": 0.5602,
+      "recall": 0.8527,
+      "f1": 0.6762,
+      "roc_auc": 0.9022,
+      "pr_auc": 0.7538,
+      "brier_score": 0.1312
+    },
+    "random_forest": {
+      "threshold": 0.5,
+      "accuracy": 0.8132,
+      "precision": 0.5722,
+      "recall": 0.8699,
+      "f1": 0.6903,
+      "roc_auc": 0.9156,
+      "pr_auc": 0.7974,
+      "brier_score": 0.1203
+    },
+    "hist_gradient_boosting": {
+      "threshold": 0.5,
+      "accuracy": 0.8715,
+      "precision": 0.7724,
+      "recall": 0.6567,
+      "f1": 0.7099,
+      "roc_auc": 0.926,
+      "pr_auc": 0.8208,
+      "brier_score": 0.0897
+    }
+  },
+  "test_metrics_selected_default_0_5": {
+    "threshold": 0.5,
+    "accuracy": 0.8715,
+    "precision": 0.7724,
+    "recall": 0.6567,
+    "f1": 0.7099,
+    "roc_auc": 0.926,
+    "pr_auc": 0.8208,
+    "brier_score": 0.0897
+  },
+  "test_metrics_selected_tuned": {
+    "threshold": 0.36,
+    "accuracy": 0.8591,
+    "precision": 0.6796,
+    "recall": 0.7783,
+    "f1": 0.7256,
+    "roc_auc": 0.926,
+    "pr_auc": 0.8208,
+    "brier_score": 0.0897
+  },
+  "classification_report_tuned": {
+    "<=50K": {
+      "precision": 0.926867146689256,
+      "recall": 0.8845324710320668,
+      "f1-score": 0.9052051016890728,
+      "support": 7422.0
+    },
+    ">50K": {
+      "precision": 0.6796261682242991,
+      "recall": 0.7782534246575342,
+      "f1-score": 0.7256036719217721,
+      "support": 2336.0
+    },
+    "accuracy": 0.8590899774543964,
+    "macro avg": {
+      "precision": 0.8032466574567776,
+      "recall": 0.8313929478448006,
+      "f1-score": 0.8154043868054224,
+      "support": 9758.0
+    },
+    "weighted avg": {
+      "precision": 0.8676793084340665,
+      "recall": 0.8590899774543964,
+      "f1-score": 0.8622097194451278,
+      "support": 9758.0
+    }
+  },
+  "permutation_importance": [
+    {
+      "feature": "marital_status",
+      "mean_drop_roc_auc": 0.08903,
+      "std": 0.00424
+    },
+    {
+      "feature": "capital_gain",
+      "mean_drop_roc_auc": 0.05703,
+      "std": 0.00091
+    },
+    {
+      "feature": "age",
+      "mean_drop_roc_auc": 0.04834,
+      "std": 0.0021
+    },
+    {
+      "feature": "education_num",
+      "mean_drop_roc_auc": 0.03113,
+      "std": 0.00177
+    },
+    {
+      "feature": "capital_loss",
+      "mean_drop_roc_auc": 0.01378,
+      "std": 0.00117
+    },
+    {
+      "feature": "hours_per_week",
+      "mean_drop_roc_auc": 0.01254,
+      "std": 0.00077
+    },
+    {
+      "feature": "occupation",
+      "mean_drop_roc_auc": 0.01011,
+      "std": 0.00081
+    },
+    {
+      "feature": "relationship",
+      "mean_drop_roc_auc": 0.00286,
+      "std": 0.00042
+    },
+    {
+      "feature": "workclass",
+      "mean_drop_roc_auc": 0.00239,
+      "std": 0.00024
+    },
+    {
+      "feature": "sex",
+      "mean_drop_roc_auc": 0.00208,
+      "std": 0.00058
+    },
+    {
+      "feature": "fnlwgt",
+      "mean_drop_roc_auc": 0.00142,
+      "std": 0.00027
+    },
+    {
+      "feature": "native_country",
+      "mean_drop_roc_auc": 0.00111,
+      "std": 0.00022
+    },
+    {
+      "feature": "race",
+      "mean_drop_roc_auc": 0.00065,
+      "std": 0.00022
+    },
+    {
+      "feature": "education",
+      "mean_drop_roc_auc": -0.0001,
+      "std": 7e-05
+    }
+  ],
+  "fairness_audit_by_sex": {
+    "Female": {
+      "count": 3232,
+      "positive_rate_true": 0.104,
+      "selection_rate_pred": 0.1083,
+      "accuracy": 0.9282,
+      "f1": 0.6618,
+      "roc_auc": 0.9364,
+      "tpr": 0.6756,
+      "fpr": 0.0425
+    },
+    "Male": {
+      "count": 6526,
+      "positive_rate_true": 0.3065,
+      "selection_rate_pred": 0.3563,
+      "accuracy": 0.8249,
+      "f1": 0.7357,
+      "roc_auc": 0.9092,
+      "tpr": 0.7955,
+      "fpr": 0.1622
+    }
+  }
+}
