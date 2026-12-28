@@ -104,7 +104,7 @@ cd adult-income-ml-pipeline
 python -m venv .venv
 # Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
 pip install -r requirements-dev.txt
-pip install -e . --no-build-isolation
+pip install -e . --no-deps
 
 # Run full 5-fold CV benchmark, OOF threshold tuning, fairness audit & plot export
 python -m adult_income.train --output-dir .
