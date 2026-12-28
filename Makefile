@@ -1,8 +1,8 @@
 .PHONY: install train test lint api docker-build docker-run
 
 install:
-	pip install -r requirements-dev.txt
-	pip install -e . --no-build-isolation
+	pip install -r requirements-dev.txt setuptools
+	pip install -e . --no-build-isolation --no-deps
 
 train:
 	PYTHONPATH=src python -m adult_income.train --output-dir .
