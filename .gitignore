@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Tests & lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Data & binary model artifacts (reproduced via `python -m adult_income.train`)
+*.csv
+*.parquet
+models/*.joblib
+models/*.pkl
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
